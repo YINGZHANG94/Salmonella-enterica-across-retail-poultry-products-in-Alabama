@@ -1,0 +1,21 @@
+# Keep README files
+!README.md
+
+# Keep LICENSE
+!LICENSE
+
+# Keep Bash scripts
+!*.sh
+
+# Keep R scripts
+!*.R
+
+# Keep .gitignore
+!.gitignore
+
+# Ignore everything
+*
+
+# Keep directories
+!*/
+EOF
